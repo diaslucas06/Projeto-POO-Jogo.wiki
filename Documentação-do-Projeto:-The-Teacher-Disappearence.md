@@ -105,7 +105,7 @@ TheTeacherDisappearance/
 * Testes de usabilidade (feedback de jogadores).
 * Correção de bugs.
 * Ajustes finais.
-* Documentação final (Documentação do Projeto: The Teacher Disappearence + comentários no código).  
+* Documentação final + comentários no código.  
 
 ## 4. Requisitos técnicos  
 ### 4.1 Exemplo de dependências (requirements.txt)  
