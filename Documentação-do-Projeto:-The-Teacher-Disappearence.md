@@ -36,41 +36,67 @@ Curiosidade: The Teacher Disappearence envolve o uso de comandos de voz em seu f
 ### 2.2 Arquitetura do Código
   
 ```
-tetris/
-├── main.py            # Ponto de entrada (inicialização do jogo)
-├── game.py            # Lógica principal (estado do jogo, loop principal)
-├── pieces.py          # Definição dos tetrominós e rotações
-├── grid.py            # Gerenciamento do grid e checagem de linhas
-├── ui/                # Interface do usuário
-│   ├── render.py      # Renderização gráfica (Pygame)
-│   └── sounds.py      # Gerenciamento de áudio
-└── utils/             # Utilitários
-    ├── config.py      # Constantes (cores, tamanhos)
-    └── scores.py      # Manipulação de high scores
+TheTeacherDisappearance/
+├── main.py              # Ponto de entrada do jogo (inicialização do Jogo)
+├── player.py            # Classe do jogador: movimentação, inventário e interação com objetos
+├── voice.py             # Comandos de voz
+├── puzzles/             # Desafios e enigmas para desbloquear novas salas e pistas
+│   ├── base.py          # Estrutura base de enigmas
+│   └── puzzles.py       # Implementação de puzzles
+├── items/               # Itens e Inventário
+│   ├── keys.py          # Chaves para destrancar salas ou armários
+│   ├── notes.py         # Bilhetes, livros e pistas
+│   ├── tools.py         # Lanternas, rádios e outros itens interativos
+├── characters/          # Personagens do jogo (colegas, professores, servidores suspeitos)
+│   ├── base.py          # Classe base para personagens
+│   └── dialogue.py      # Diálogos e interações dinâmicas
+├── ui/                  # Interface gráfica
+│   ├── render.py        # Renderização
+│   ├── hud.py           # HUD (inventário, mapa, status)
+│   └── sounds.py        # Efeitos sonoros e música
+├── utils/               # Funções auxiliares
+│   ├── config.py        # Cores, fontes, etc.
+│   └── save.py          # Salvamento de progresso
+├── data/                # Recursos externos
+│   ├── savegame.json    # Arquivo de salvamento
+│   ├── maps/            # Mapas do IFRN Caicó
+│   ├── images/          # Sprites e gráficos
+│   └── sounds/          # Sons ambiente e efeitos
 ```
   
 ## 3. Descrição Detalhada do Projeto  
-### Etapa 1: Protótipo Básico (Semana 1-2)  
-* Configuração do ambiente (Python 3.10+, Pygame 2.5+).  
-* Estrutura inicial do projeto (módulos principais).  
-* Implementação do grid e renderização básica.  
-* Movimentação manual de um bloco (sem colisões).  
+### Etapa 1: Protótipo Básico (mês 1)  
+* Configuração do ambiente (Python, Pygame). 
+* Estrutura dos arquivos (criação).  
+* Criação do máximo de artes de personagens + backgrounds (corredores do IFRN)
+* Renderização básica. 
+* Adição de personagens no mapa.
+* Movimentação manual simples do personagem no mapa.  
   
-### Etapa 2: Lógica do Jogo (Semana 3-4)  
-* Sistema completo de peças (7 tetrominós com rotações).  
-* Detecção de colisões e limites do grid.  
-* Lógica de linhas completas e pontuação.  
-* Controles do jogador (teclado/configurável).  
+### Etapa 2: Lógica do Jogo (mês 2)  
+* Criação do HUD inicial (inventário e itens).
+* Detecção de colisões (do personagem com os limites).
+* Criação de mais artes da interface gráfica.
+* Menu inicial e telas auxiliares (pausa, sair, continuar)..
+* Criação dos primeiros enigmas.       
   
-### Etapa 3: Polimento (Semana 5)
-* Menu inicial e telas auxiliares (pausa/game over).  
-* Sistema de níveis (velocidade aumenta progressivamente).  
-* Efeitos sonoros e high score.  
+### Etapa 3: Polimento (mês 3)
+* Adicionar novos personagens (presentes nos puzzles).
+* Adicionar diálogos simples e interações com os personagens.
+* Criação de mais artes para itens (necessário) e interface (caso necessário).
+* Adicionar itens ao mapa.
+* Finalização do HUD. 
   
-### Etapa 4: Testes e Entrega Final (Semana 6)  
-* Testes de usabilidade (feedback de jogadores).  
-* Correção de bugs (ex.: ghosting de peças).  
+### Etapa 4: Testes e Entrega Final (mês 4)  
+* Implementação do salvamento do jogo.
+* Adição de elementos gráficos ao mapa (itens, salas, inventário).
+* Criação de mais puzzles e implementação no mapa.
+* Finalização dos diálogos + interações.   
 * Documentação final (README.md + comentários no código).  
+
+### Etapa 5: 
+
+### Etapa 6:
   
 ## 4. Requisitos técnicos  
 ### 4.1 Exemplo de dependências (requirements.txt)  
