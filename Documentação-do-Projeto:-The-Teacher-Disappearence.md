@@ -65,39 +65,48 @@ TheTeacherDisappearance/
 ```
   
 ## 3. Descrição Detalhada do Projeto  
-### Etapa 1: Protótipo Básico (mês 1)  
+### Etapa 1: Protótipo Básico (Mês 1)  
 * Configuração do ambiente (Python, Pygame). 
 * Estrutura dos arquivos (criação).  
-* Criação do máximo de artes de personagens + backgrounds (corredores do IFRN)
+* Criação do máximo de artes de personagens + backgrounds (corredores do IFRN).
 * Renderização básica. 
-* Adição de personagens no mapa.
+* Adição de personagem no mapa.
 * Movimentação manual simples do personagem no mapa.  
   
-### Etapa 2: Lógica do Jogo (mês 2)  
+### Etapa 2: Interface básica/ambientação (Mês 2)  
 * Criação do HUD inicial (inventário e itens).
 * Detecção de colisões (do personagem com os limites).
 * Criação de mais artes da interface gráfica.
-* Menu inicial e telas auxiliares (pausa, sair, continuar)..
-* Criação dos primeiros enigmas.       
+* Menu inicial e telas auxiliares (pausa, sair, continuar).
+* Criação dos primeiros enigmas.  
   
-### Etapa 3: Polimento (mês 3)
+### Etapa 3: Elementos importantes para a história (Mês 3)
 * Adicionar novos personagens (presentes nos puzzles).
 * Adicionar diálogos simples e interações com os personagens.
 * Criação de mais artes para itens (necessário) e interface (caso necessário).
 * Adicionar itens ao mapa.
 * Finalização do HUD. 
   
-### Etapa 4: Testes e Entrega Final (mês 4)  
+### Etapa 4: Progressão da história (Mês 4)
 * Implementação do salvamento do jogo.
 * Adição de elementos gráficos ao mapa (itens, salas, inventário).
 * Criação de mais puzzles e implementação no mapa.
-* Finalização dos diálogos + interações.   
-* Documentação final (README.md + comentários no código).  
+* Finalização dos diálogos + interações.
+* Criação de mais artes (caso necessário).  
 
-### Etapa 5: 
+### Etapa 5: Funcionalidades necessárias (Mês 5)  
+* Implementação dos efeitos sonoros e músicas de fundo.
+* Implementação dos comandos de voz.
+* Ajustes nos puzzles (dificuldade, fluidez).
+* Ajustes nas artes.
+* Easter Egg do jogo.
 
-### Etapa 6:
-  
+### Etapa 6: Polimento, Testes e Entrega Final (Mês 6)  
+* Testes de usabilidade (feedback de jogadores).
+* Correção de bugs.
+* Ajustes finais.
+* Documentação final (Documentação do Projeto: The Teacher Disappearence + comentários no código).  
+
 ## 4. Requisitos técnicos  
 ### 4.1 Exemplo de dependências (requirements.txt)  
 
