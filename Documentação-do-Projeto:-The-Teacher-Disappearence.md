@@ -87,7 +87,7 @@ TheTeacherDisappearance/
 * Adicionar itens ao mapa.
 * Finalização do HUD. 
   
-### Etapa 4: Progressão da história (Mês 4)
+### Etapa 4: Progressão da história ()
 * Implementação do salvamento do jogo.
 * Adição de elementos gráficos ao mapa (itens, salas, inventário).
 * Criação de mais puzzles e implementação no mapa.
