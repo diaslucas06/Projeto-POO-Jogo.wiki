@@ -112,6 +112,6 @@ TheTeacherDisappearance/
 
 ```
 Python 3.12.10
-Pygame==2.6.1
+Pygame 2.6.1
 ```
 
