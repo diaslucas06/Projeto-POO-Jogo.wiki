@@ -111,7 +111,7 @@ TheTeacherDisappearance/
 ### 4.1 Exemplo de dependências (requirements.txt)  
 
 ```
-pygame==2.5.2
-numpy==1.26.0  # Opcional para cálculos de matrizes
+Python 3.12.10
+Pygame==2.6.1
 ```
 
