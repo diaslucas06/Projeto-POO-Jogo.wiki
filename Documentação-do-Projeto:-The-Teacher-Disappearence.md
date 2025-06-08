@@ -64,7 +64,7 @@ TheTeacherDisappearance/
 │   └── sounds/          # Sons ambiente e efeitos
 ```
   
-## 3. Descrição Detalhada do Projeto  
+## 3. Etapas de Entrega (Cronograma Detalhado)  
 ### Etapa 1: Protótipo Básico (Mês 1)  
 * Configuração do ambiente (Python, Pygame). 
 * Estrutura dos arquivos (criação).  
