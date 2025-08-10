@@ -73,21 +73,19 @@ TheTeacherDisappearance/
 * Movimentação manual simples do personagem no mapa.  
   
 ### Etapa 2: Interface básica/ambientação (Mês 2)  
-* Criação do HUD inicial (inventário e itens).
-* Detecção de colisões (do personagem com os limites).
 * Criação de mais artes da interface gráfica.
 * Menu inicial e telas auxiliares (pausa, sair, continuar).
 * Criação dos primeiros enigmas.  
   
 ### Etapa 3: Elementos importantes para a história (Mês 3)
+* Criação do HUD inicial (inventário e itens).
+* Detecção de colisões (do personagem com os limites).
 * Adicionar novos personagens (presentes nos puzzles).
 * Adicionar diálogos simples e interações com os personagens.
 * Criação de mais artes para itens (necessário) e interface (caso necessário).
-* Adicionar itens ao mapa.
-* Finalização do HUD. 
   
 ### Etapa 4: Progressão da história (Mês 4)
-* Implementação do salvamento do jogo.
+* Implementação do salvamento de progresso do jogo.
 * Adição de elementos gráficos ao mapa (itens, salas, inventário).
 * Criação de mais puzzles e implementação no mapa.
 * Finalização dos diálogos + interações.
