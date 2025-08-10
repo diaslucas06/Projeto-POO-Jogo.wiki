@@ -60,6 +60,7 @@ TheTeacherDisappearance/
 ├── data/                # Recursos externos
 │   ├── images/          # Sprites e gráficos
 │   └── sounds/          # Sons ambiente e efeitos
+│   └── fonts/           # Fontes utilizadas
 ```
   
 ## 3. Etapas de Entrega (Cronograma Detalhado)  
