@@ -9,7 +9,7 @@
   
 ## 2. Descrição Detalhada do Projeto  
 ### O que é o The Teacher Disappearence?  
-The Teacher Disappearence é um jogo de suspense investigativo, composto por enigmas e obstáculos a serem superados. O jogador, aluno da escola, tem como objetivo descobrir o que aconteceu com a professora Maíra, que está desaparecida do Instituto Federal do Rio Grande do Norte Campus Caicó há alguns dias. O mistério começa quando o aluno encontra uma matrícula estranha em um livro incomum da biblioteca do Campus, que tem gravado no interior de sua capa o nome da professora sumida, esse livro leva o usuário a um grande quebra-cabeça de pistas a serem desvendadas. Sua trajetória no jogo envolve coletar itens, explorar a escola e conversar com personagens, com o auxílio de um mapa para guiá-lo pelos caminhos incertos, descobrindo lugares nunca antes vistos. 
+The Teacher Disappearence é um jogo de suspense investigativo, composto por enigmas e obstáculos a serem superados. O jogador, aluno da escola, tem como objetivo descobrir o que aconteceu com a professora Maíra, que está desaparecida do Instituto Federal do Rio Grande do Norte Campus Caicó há alguns dias. O mistério começa quando o aluno encontra uma matrícula estranha em um livro incomum da biblioteca do Campus, que tem gravado em seu interior o nome da professora sumida, esse livro leva o usuário a um grande quebra-cabeça de pistas a serem desvendadas. Sua trajetória no jogo envolve coletar itens, explorar a escola e conversar com personagens, descobrindo lugares nunca antes vistos. 
   
 Curiosidade: The Teacher Disappearence envolve o uso de comandos de voz em seu funcionamento geral (pausar, começar, sair, pegar, entre outros) e para entrar em salas restritas ou acessar informações em computadores. O uso dessa funcionalidade melhora a inserção do jogador com o ambiente digital, aumentando o divertimento.
   
@@ -20,7 +20,6 @@ Curiosidade: The Teacher Disappearence envolve o uso de comandos de voz em seu f
   * Sistema de coleta de itens (livros, bilhetes, entre outros).  
   * Detecção de eventos (ao entrar em salas específicas).  
   * Sistema de pistas e progressão narrativa.  
-  * Comandos de voz (utilizados em seu funcionamento geral e em partes específicas).
   
 * **Interface Gráfica**:  
   
@@ -32,6 +31,7 @@ Curiosidade: The Teacher Disappearence envolve o uso de comandos de voz em seu f
   
   * Trilhas sonoras e efeitos sonoros personalizados.  
   * Sistema de múltiplos finais.  
+  * Comandos de voz.
   
 ### 2.2 Arquitetura do Código
   
@@ -52,14 +52,12 @@ TheTeacherDisappearance/
 │   └── dialogue.py      # Diálogos e interações dinâmicas
 ├── ui/                  # Interface gráfica
 │   ├── render.py        # Renderização
-│   ├── hud.py           # HUD (inventário, mapa, status)
+│   ├── hud.py           # HUD (inventário, status)
 │   └── sounds.py        # Efeitos sonoros e música
 ├── utils/               # Funções auxiliares
 │   ├── config.py        # Cores, fontes, etc.
 │   └── save.py          # Salvamento de progresso
 ├── data/                # Recursos externos
-│   ├── savegame.json    # Arquivo de salvamento
-│   ├── maps/            # Mapas do IFRN Caicó
 │   ├── images/          # Sprites e gráficos
 │   └── sounds/          # Sons ambiente e efeitos
 ```
